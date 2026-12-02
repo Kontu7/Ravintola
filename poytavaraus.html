@@ -26,7 +26,34 @@
     <div class="container">
       <!-- PÖYTÄVARAUKSEN SISÄLTÖ TÄHÄN -->
       <h1>Pöytävaraus</h1>
-      <p>Varauslomake tulee tähän.</p>
+     
+
+      <div class="lomakkeet">
+      <form action="#">
+
+        <div>
+        <label for="nimi">Nimi*</label>
+        <input type="text" name="nimi" id="nimi" required>
+        </div>
+
+        <div>
+        <label for="paikat">Seurueen koko*</label>
+        <input type="number" name="paikat" id="paikat" max="8" min="2" required>
+        </div>
+        
+        <div>
+        <label for="kellonaika">Kellonaika*</label>
+        <input type="time" name="kellonaika" id="kellonaika">
+        </div>
+
+        <div>
+        <label for="ajankohta">Ajankohta*</label>
+        <input type="date" name="ajankohta" id="ajankohta">
+        </div>
+
+        <div class="nappi"><button type="submit">Varaa pöytä</button></div>
+      </form>
+      </div>
     </div>
   </main>
 

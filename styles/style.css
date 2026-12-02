@@ -88,6 +88,17 @@ main {
   color: var(--vari-paa);
 }
 
+/*Lomakkeet tyylit*/
+
+.lomakkeet div{
+  display: flex;
+  flex-direction: column;
+  
+  
+}
+
+
+
 /* ---------- Footer ---------- */
 
 .site-footer {
