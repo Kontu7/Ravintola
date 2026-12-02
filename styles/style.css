@@ -139,6 +139,13 @@ main {
 
 
 /* ---------- Sivukohtaiset tyylit ---------- */
+h1, h2 {
+  color: var(--vari-paa);
+}
+
+main a {
+  color: var(--vari-paa);
+}
 
 /* --- Etusivu --- */
 .etusivu {
@@ -223,6 +230,13 @@ main {
 }
 
 /* --- Menu --- */
+.ruokalista {
+  list-style: none;
+  padding: 0;
+}
+.ruokalista li {
+  margin-bottom: 15px;
+}
 
 
 /* --- Pöytävaraus --- */
