@@ -22,14 +22,14 @@
     </div>
   </header>
 
-  <main>
+ <main>
     <div class="container">
-      <!-- PÖYTÄVARAUKSEN SISÄLTÖ TÄHÄN -->
       <h1>Pöytävaraus</h1>
-     
+      <p>Täytä lomake, niin varaamme teille pöydän. Yli 8 hengen ryhmät, soittakaa numeroon
+        <a href="tel:+358401234567">040 123 4567</a>.</p>
 
       <div class="lomakkeet">
-      <form action="#">
+      <form action="kiitos.html">
 
         <div>
         <label for="nimi">Nimi*</label>
@@ -37,21 +37,38 @@
         </div>
 
         <div>
-        <label for="paikat">Seurueen koko*</label>
-        <input type="number" name="paikat" id="paikat" max="8" min="2" required>
+        <label for="puhelin">Puhelin*</label>
+        <input type="tel" name="puhelin" id="puhelin" required>
         </div>
-        
+
+        <div>
+        <label for="sahkoposti">Sähköposti*</label>
+        <input type="email" name="sahkoposti" id="sahkoposti" required>
+        </div>
+
+        <div>
+        <label for="paikat">Seurueen koko*</label>
+        <input type="number" name="paikat" id="paikat" min="1" max="8" value="2" required>
+        </div>
+
+        <div>
+        <label for="paivamaara">Päivämäärä*</label>
+        <input type="date" name="paivamaara" id="paivamaara" required>
+        </div>
+
         <div>
         <label for="kellonaika">Kellonaika*</label>
-        <input type="time" name="kellonaika" id="kellonaika">
+        <input type="time" name="kellonaika" id="kellonaika" min="11:00" max="21:00" required>
+        <small>Viimeinen varausaika: ma-pe klo 20, la klo 21, su klo 18</small>
         </div>
 
         <div>
-        <label for="ajankohta">Ajankohta*</label>
-        <input type="date" name="ajankohta" id="ajankohta">
+        <label for="lisatiedot">Lisätietoja esim. allergiat</label>
+        <textarea name="lisatiedot" id="lisatiedot" rows="4"></textarea>
         </div>
 
-        <div class="nappi"><button type="submit">Varaa pöytä</button></div>
+        <p>* pakollinen kenttä</p>
+        <button type="submit" class="varaa-nappi">Varaa pöytä</button>
       </form>
       </div>
     </div>

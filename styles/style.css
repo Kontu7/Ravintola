@@ -88,16 +88,6 @@ main {
   color: var(--vari-paa);
 }
 
-/*Lomakkeet tyylit*/
-
-.lomakkeet div{
-  display: flex;
-  flex-direction: column;
-  
-  
-}
-
-
 
 /* ---------- Footer ---------- */
 
@@ -240,3 +230,36 @@ main a {
 
 
 /* --- Pöytävaraus --- */
+.lomakkeet {
+  max-width: 400px;
+}
+.lomakkeet div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.lomakkeet label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.lomakkeet input,
+.lomakkeet textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+.varaa-nappi {
+  padding: 12px 25px;
+  background-color: var(--vari-paa);
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.varaa-nappi:hover {
+  background-color: var(--vari-korostus);
+  color: var(--vari-paa);
+}
